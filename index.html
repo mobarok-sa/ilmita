@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LingoSpeak</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, sans-serif; }
+    body { background: #f8fafc; color: #0f172a; }
+    header {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 20px 40px; background: white; border-bottom: 1px solid #e2e8f0;
+    }
+    nav a { margin-left: 20px; text-decoration: none; color: #334155; }
+    .hero {
+      max-width: 1100px; margin: 60px auto; padding: 0 20px;
+      display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center;
+    }
+    .hero h1 { font-size: 48px; line-height: 1.2; }
+    .hero p { margin-top: 20px; font-size: 18px; color: #475569; }
+    .btn {
+      display: inline-block; margin-top: 30px; padding: 14px 24px;
+      background: #0f172a; color: white; border-radius: 12px; text-decoration: none;
+    }
+    .card {
+      background: white; padding: 30px; border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    }
+    .lesson-box {
+      margin-top: 20px; height: 180px; border: 2px dashed #cbd5e1;
+      border-radius: 16px; display: flex; align-items: center; justify-content: center;
+      color: #64748b;
+    }
+    @media (max-width: 768px) {
+      .hero { grid-template-columns: 1fr; }
+      .hero h1 { font-size: 36px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h2>LingoSpeak</h2>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Courses</a>
+      <a href="#">About</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <h1>Learn Arabic & English by speaking daily</h1>
+      <p>
+        Practice real conversations, daily phrases, pronunciation audio,
+        and vocabulary in a simple modern learning platform.
+      </p>
+      <a href="#" class="btn" onclick="startLearning()">Start Learning</a>
+    </div>
+
+    <div class="card">
+      <h3>Today’s Lesson</h3>
+      <p style="margin-top: 10px; color:#475569;">Arabic greetings and daily conversation practice.</p>
+      <div class="lesson-box">Lesson Preview</div>
+    </div>
+  </section>
+
+  <script>
+    function startLearning() {
+      alert('Welcome to LingoSpeak! Login and lessons will be added next.');
+    }
+  </script>
+</body>
+</html>
